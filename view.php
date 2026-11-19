@@ -41,7 +41,7 @@ if ($id) {
     $course         = $DB->get_record('course', array('id' => $moduleinstance->course), '*', MUST_EXIST);
     $cm             = get_coursemodule_from_instance('rocketchat', $moduleinstance->id, $course->id, false, MUST_EXIST);
 } else {
-    throw new moodle_exception('missingparam');
+    throw new core\exception\moodle_exception('missingparam');
 }
 
 require_login($course, true, $cm);

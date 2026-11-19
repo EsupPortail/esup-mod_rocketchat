@@ -27,6 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once($CFG->dirroot. '/mod/rocketchat/locallib.php');
 use \mod_rocketchat\api\manager\rocket_chat_api_manager;
+use core\exception\moodle_exception;
 
 /**
  * Return if the plugin supports $feature.

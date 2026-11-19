@@ -27,6 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 use \mod_rocketchat\api\manager\rocket_chat_api_manager;
 use RocketChat\RocketChatException;
+use core\exception\moodle_exception;
 
 class mod_rocketchat_tools {
     /** Display new window */

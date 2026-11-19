@@ -25,6 +25,7 @@
 
 namespace mod_rocketchat\api\manager;
 
+use core\exception\moodle_exception;
 use Horde\Socket\Client\Exception;
 use RocketChat\RocketChatException;
 

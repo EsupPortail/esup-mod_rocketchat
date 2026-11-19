@@ -25,6 +25,7 @@
 namespace mod_rocketchat;
 
 use mod_rocketchat\api\manager\rocket_chat_api_manager;
+use core\exception\moodle_exception;
 
 defined('MOODLE_INTERNAL') || die();
 global $CFG;

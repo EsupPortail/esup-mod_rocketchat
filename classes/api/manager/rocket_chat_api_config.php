@@ -25,7 +25,8 @@
 
 namespace mod_rocketchat\api\manager;
 
-use moodle_exception;
+
+use core\exception\moodle_exception;
 
 class rocket_chat_api_config {
     private $instanceurl;
