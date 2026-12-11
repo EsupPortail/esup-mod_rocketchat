@@ -11,7 +11,7 @@ class Group extends Client {
     public $name;
     public $members = array();
     public $archived = false;
-    public $readonly = true;
+    public $readonly = false;
     public $announcement = "";
 
     public function __construct($name, $members = array(), $options = array(), $instanceurl = null, $restroot = null){
@@ -57,7 +57,7 @@ class Group extends Client {
         }
 
         $response = Request::post( $this->api . 'groups.create' )
-            ->body(array('name' => $this->name, 'members' => $members_id, 'archived' => $this->archived, 'readonly' => $this->readonly))
+            ->body(array('name' => $this->name, 'members' => $members_id, 'readOnly' => $this->readonly))
             ->send();
 
         if( self::success($response) ) {
